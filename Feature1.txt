@@ -1,1 +1,2 @@
 Added file feature1.txt in feature1 branch.
+Modified file in feature2 branch
